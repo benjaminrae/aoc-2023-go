@@ -1,5 +1,5 @@
 module adventofcode
 
-go 1.21.4
+go 1.25.0
 
-require golang.org/x/text v0.14.0 // indirect
+require golang.org/x/text v0.39.0
